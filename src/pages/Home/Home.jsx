@@ -38,11 +38,6 @@ export default function Home() {
 
       {/* This will only be added if they enter the password incorrectly. */}
       {errorMessage && <p>{errorMessage}</p>}
-
-      {/* <Link to="/game">
-        <button>Start Game</button>
-      </Link> */}
-      {/* <button onClick={() => navigate("/game")}>Start Game</button> */}
     </main>
   );
 }
